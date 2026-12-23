@@ -1,10 +1,14 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'core/constants/app_strings.dart';
 import 'core/routing/route_paths.dart';
 import 'core/theme/app_theme.dart';
 import 'core/utils/preferences_store.dart';
+import 'data/repositories/reference_data_repository.dart';
 import 'features/onboarding/onboarding_screen.dart';
+import 'features/services/catalogue_controller.dart';
 import 'features/splash/splash_screen.dart';
 import 'shared/widgets/app_shell.dart';
 import 'features/profile/about_screen.dart';
@@ -27,11 +31,14 @@ class _ApplyaAppState extends State<ApplyaApp> {
       };
 
   ThemeMode _themeMode = ThemeMode.system;
+  late final CatalogueController _catalogue = CatalogueController(widget.preferences);
 
   @override
   void initState() {
     super.initState();
     _themeMode = _parse(widget.preferences.themeMode);
+    // Memoized bundle load; also called in main() before runApp.
+    unawaited(ReferenceDataRepository.instance.load());
   }
 
   void setThemeMode(ThemeMode mode) {
@@ -58,6 +65,10 @@ class _ApplyaAppState extends State<ApplyaApp> {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
+      builder: (context, child) => CatalogueScope(
+        controller: _catalogue,
+        child: child ?? const SizedBox.shrink(),
+      ),
       initialRoute: RoutePaths.splash,
       routes: {
         RoutePaths.splash: (_) => SplashScreen(preferences: widget.preferences),

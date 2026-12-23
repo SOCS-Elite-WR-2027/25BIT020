@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "lastVerified": "2026-12-23",
+  "policy": "Read-only reference catalogue. Official portal URLs and listed facts were checked against gov.in, nic.in and tn.gov.in pages on 2026-12-23. Details not confirmed on an official source are explicitly marked 'Needs verification'. Applya is an independent guidance tool and never submits applications or collects Aadhaar, OTP, passwords or bank details.",
+  "services": [
+    {
+      "id": "aadhaar-services",
+      "name": "Aadhaar Services (myAadhaar)",
+      "department": "Unique Identification Authority of India (UIDAI)",
+      "jurisdiction": "central",
+      "categoryId": "identity",
+      "shortDescription": "Verify Aadhaar, check registered mobile or email, retrieve EID/UID and generate a VID.",
+      "overview": "UIDAI's official Aadhaar Services page lists self-service utilities including Verify Aadhaar, Verify Registered Mobile or Email ID, Retrieve Aadhaar (EID/UID) and Generate VID, a temporary revocable 16-digit number used in place of an Aadhaar number.",
+      "whoCanApply": "Aadhaar holders who need UIDAI's official self-service utilities.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on the official UIDAI portal.",
+      "incomeCriteria": "Not applicable",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Open the official UIDAI Aadhaar Services page",
+          "description": "Go to https://www.uidai.gov.in/en/my-aadhaar/avail-aadhaar-services.html.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Choose the required service",
+          "description": "Select the listed service link on myaadhaar.uidai.gov.in and follow the on-screen instructions.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: document requirements, fees and processing time for individual Aadhaar update services are not listed here; check the official UIDAI portal.",
+      "officialUrl": "https://www.uidai.gov.in/en/my-aadhaar/avail-aadhaar-services.html",
+      "officialDomain": "uidai.gov.in",
+      "importantNotes": [
+        "Needs verification: document checklists, fees and timelines for specific Aadhaar update transactions must be confirmed on the official portal.",
+        "Never share your Aadhaar number, OTP or passwords with Applya or any unverified website."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://www.uidai.gov.in/en/my-aadhaar/avail-aadhaar-services.html"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "digilocker",
+      "name": "DigiLocker Digital Document Wallet",
+      "department": "Ministry of Electronics & Information Technology (MeitY)",
+      "jurisdiction": "central",
+      "categoryId": "identity",
+      "shortDescription": "Access, store, share and verify authentic digital documents and certificates.",
+      "overview": "DigiLocker is a Digital India initiative of MeitY that provides a secure cloud-based wallet for authentic digital documents and certificates issued by government bodies. The official site describes four steps: Register, Verify, Fetch and Share.",
+      "whoCanApply": "Indian citizens who want a digital document wallet for fetched official documents.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on digilocker.gov.in.",
+      "incomeCriteria": "Not applicable",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Register",
+          "description": "Create your DigiLocker account on the official portal.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Verify",
+          "description": "Verify your identity securely as instructed by DigiLocker.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Fetch",
+          "description": "Fetch your official documents into the wallet.",
+          "officialOnly": true
+        },
+        {
+          "order": 4,
+          "title": "Share",
+          "description": "Share documents securely using the official verification flow.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: the list of available issuers, document types and verification methods may change; confirm on digilocker.gov.in.",
+      "officialUrl": "https://www.digilocker.gov.in/",
+      "officialDomain": "digilocker.gov.in",
+      "importantNotes": [
+        "Needs verification: supported document issuers and identity-verification requirements are maintained by DigiLocker; check the official site for the current list."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://www.digilocker.gov.in/"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "passport-seva",
+      "name": "Passport Seva – Fresh Passport / Re-issue",
+      "department": "Ministry of External Affairs, Government of India",
+      "jurisdiction": "central",
+      "categoryId": "identity",
+      "shortDescription": "Apply online for a fresh passport or re-issue and schedule a Passport Seva Kendra appointment.",
+      "overview": "The official Passport Seva online form-submission page publishes the step-by-step process for fresh and re-issue passport applications, from registration to visiting the Passport Seva Kendra (PSK) or Regional Passport Office.",
+      "whoCanApply": "Applicants for a fresh passport or re-issue of an existing passport through the Passport Seva portal.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on passportindia.gov.in.",
+      "incomeCriteria": "Not applicable",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Register",
+          "description": "Register through the Passport Seva Online Portal.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Log in",
+          "description": "Log in with your registered Login ID.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Start the application",
+          "description": "Click 'Apply for Fresh Passport / Re-issue of Passport'.",
+          "officialOnly": true
+        },
+        {
+          "order": 4,
+          "title": "Complete and submit the form",
+          "description": "Fill in the required details and submit the online form.",
+          "officialOnly": true
+        },
+        {
+          "order": 5,
+          "title": "Pay and schedule an appointment",
+          "description": "Use 'Pay and Schedule Appointment' from 'View Saved/Submitted Applications'.",
+          "officialOnly": true
+        },
+        {
+          "order": 6,
+          "title": "Save the application receipt",
+          "description": "Print the Application Receipt with ARN/Appointment Number; an SMS with appointment details is also accepted as proof of appointment.",
+          "officialOnly": true
+        },
+        {
+          "order": 7,
+          "title": "Visit the Passport Seva Kendra",
+          "description": "Attend your appointment at the PSK/Regional Passport Office as notified on the official portal.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: fees, document lists and appointment availability depend on the application type and location; confirm on the official portal.",
+      "officialUrl": "https://portal2.passportindia.gov.in/AppOnlineProject/online/procFormSubOnl",
+      "officialDomain": "passportindia.gov.in",
+      "importantNotes": [
+        "Needs verification: document requirements, fee amounts and processing timelines are not listed here; check the official Passport Seva portal.",
+        "Applya does not submit passport applications or store portal login credentials."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://portal2.passportindia.gov.in/AppOnlineProject/online/procFormSubOnl"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "sarathi-dl",
+      "name": "Learner's Licence & Driving Licence (Sarathi)",
+      "department": "Ministry of Road Transport & Highways / Tamil Nadu Transport Department",
+      "jurisdiction": "central",
+      "categoryId": "identity",
+      "shortDescription": "Online learner's licence, driving licence, renewal and RTO appointment services via Sarathi Parivahan.",
+      "overview": "The Tamil Nadu Transport Department policy note states that driving-licence transactions are facilitated through the Sarathi Parivahan portal (https://sarathi.parivahan.gov.in/), including learner's licence, driving licence issue and renewals. Tamil Nadu e-Sevai centres also offer learner's licence online application and DL appointment booking.",
+      "whoCanApply": "Applicants aged 18 years and above may apply for a Driving Licence after holding a Learner's Licence (as stated in the Tamil Nadu Transport Department policy note).",
+      "eligibility": [],
+      "ageCriteria": "18 years and above for a Driving Licence (Tamil Nadu Transport Department policy note).",
+      "incomeCriteria": "Not applicable",
+      "documents": [
+        {
+          "id": "sarathi-age-proof",
+          "name": "Age proof",
+          "description": "Listed among documents to upload in the Tamil Nadu Transport Department policy note; confirm the accepted proofs on Sarathi.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "sarathi-address-proof",
+          "name": "Address proof",
+          "description": "Listed among documents to upload in the Tamil Nadu Transport Department policy note.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "sarathi-blood-group",
+          "name": "Blood group details",
+          "description": "Mentioned in the Tamil Nadu Transport Department policy note as part of the DL application upload.",
+          "isOptional": false,
+          "isVerified": true
+        }
+      ],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Obtain a Learner's Licence first",
+          "description": "The Learner's Licence is valid for six months before applying for a permanent Driving Licence.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Select your RTO / unit office",
+          "description": "Choose the Regional Transport Office or Motor Vehicle Inspector office using your PIN code on Sarathi.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Fill details, upload proofs and pay the fee",
+          "description": "Submit the online application with required proofs and prescribed fee on the official portal.",
+          "officialOnly": true
+        },
+        {
+          "order": 4,
+          "title": "Book an appointment and appear for the test",
+          "description": "Select an appointment slot for photographs and appear for the preliminary test at the RTO/Unit Office.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: exact fees, accepted document variants and test schedules vary by RTO and transaction; confirm on sarathi.parivahan.gov.in.",
+      "officialUrl": "https://sarathi.parivahan.gov.in/",
+      "officialDomain": "parivahan.gov.in",
+      "importantNotes": [
+        "Needs verification: the complete document checklist, fee amounts and appointment availability should be checked on the official Sarathi portal or at your RTO.",
+        "Tamil Nadu e-Sevai centres also provide assisted learner's licence application and DL appointment services."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://cms.tn.gov.in/cms_migrated/document/docfiles/mvaa_e_pn_2022_23.pdf",
+        "https://it.tn.gov.in/en/List_of_services_offered_in_e-sevai_centres",
+        "https://sarathi.parivahan.gov.in/"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "tn-birth-certificate",
+      "name": "Printing of Birth Certificate (Tamil Nadu)",
+      "department": "Directorate of Public Health / Greater Chennai Corporation (Tamil Nadu e-Sevai)",
+      "jurisdiction": "stateTamilNadu",
+      "categoryId": "identity",
+      "shortDescription": "Search birth registration records and print a birth certificate through Tamil Nadu's official e-Sevai services.",
+      "overview": "The official Tamil Nadu e-Sevai service list includes 'Printing of Birth Certificate' (COC-101 for Greater Chennai Corporation and DPH-102 through the Directorate of Public Health). The Tamil Nadu Urban e-Pay portal provides birth registration search and print-birth-certificate services.",
+      "whoCanApply": "Applicants seeking a printed copy of a registered birth in the relevant Tamil Nadu local body.",
+      "eligibility": [],
+      "ageCriteria": "Not applicable",
+      "incomeCriteria": "Not applicable",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Sign in to the official Tamil Nadu e-District / e-Sevai portal",
+          "description": "The official user manual states that a valid username and password are required.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Select the department and service",
+          "description": "Choose your department, then select 'Printing of Birth Certificate' (for example COC-101).",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Search the record and print the certificate",
+          "description": "Recheck entries before submission and follow the official on-screen instructions.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: required documents, service charges and processing time vary by local body; confirm on the official e-Sevai portal.",
+      "officialUrl": "https://tnurbanepay.tn.gov.in/View_BirthRegistrationPrint.aspx",
+      "officialDomain": "tn.gov.in",
+      "importantNotes": [
+        "Needs verification: document requirements, eligible local bodies and applicable charges differ across municipalities and corporations; confirm on the official portal before applying.",
+        "Applya does not store login credentials or submit e-Sevai requests."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://www.tnesevai.tn.gov.in/Pages/PPT/COC_101_PrintingofBirthCertificate.pdf",
+        "https://tnesevai.tn.gov.in/citizen/EsevaiServiceList.html",
+        "https://tnurbanepay.tn.gov.in/View_BirthRegistrationPrint.aspx"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "nsp",
+      "name": "National Scholarship Portal (NSP)",
+      "department": "Ministry of Education / Government of India",
+      "jurisdiction": "central",
+      "categoryId": "education",
+      "shortDescription": "Discover and apply for central and state scholarship schemes on the official NSP.",
+      "overview": "The National Scholarship Portal (scholarships.gov.in) provides sections for Students, Institutions, Officers, Public and Fellowship, along with scheme announcements and application windows such as the PM-USP Central Sector Scheme of Scholarship for College and University Students.",
+      "whoCanApply": "Students eligible under an active central or state scholarship scheme listed on NSP.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification: varies by scholarship scheme on scholarships.gov.in.",
+      "incomeCriteria": "Needs verification: varies by scholarship scheme on scholarships.gov.in.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Visit the official NSP",
+          "description": "Open https://scholarships.gov.in/ and review current announcements and scheme guidelines.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Select the applicable scheme",
+          "description": "Check eligibility, required documents and the current closing date on the official portal.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: scheme-specific documents, deadlines and disbursement timelines are published on NSP for each cycle.",
+      "officialUrl": "https://scholarships.gov.in/",
+      "officialDomain": "scholarships.gov.in",
+      "importantNotes": [
+        "Needs verification: eligibility, documents and deadlines change for every scholarship cycle; check the current NSP announcement.",
+        "Applya does not submit scholarship applications or collect login credentials."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://scholarships.gov.in/"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "pudhumai-penn",
+      "name": "Pudhumai Penn Scheme (Higher Education Assurance)",
+      "department": "Social Welfare and Women Empowerment Department, Government of Tamil Nadu",
+      "jurisdiction": "stateTamilNadu",
+      "categoryId": "education",
+      "shortDescription": "₹1,000 per month direct bank transfer for eligible girl students from Government schools in higher education.",
+      "overview": "The Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme ('Pudhumai Penn') pays ₹1,000 per month by direct bank transfer until completion of a girl student's first higher-education course (undergraduate degree, diploma or ITI), in addition to other scholarships. From academic year 2024–25 it was extended to girl students who studied in Tamil medium in Government-aided schools.",
+      "whoCanApply": "Girl students who studied Classes 6 to 12 in Government schools (or Tamil-medium Government-aided schools from 2024–25) and are pursuing a recognised higher-education course at a college/university or recognised institution.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on the official department page.",
+      "incomeCriteria": "Needs verification on the official department page.",
+      "documents": [
+        {
+          "id": "pudhumai-school-certificate",
+          "name": "School study certificate",
+          "description": "Listed by the Tamil Nadu Institute of Labour Studies; submit only through the official channel.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "pudhumai-community-certificate",
+          "name": "Community Certificate",
+          "description": "Listed by the Tamil Nadu Institute of Labour Studies.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "pudhumai-income-certificate",
+          "name": "Income Certificate",
+          "description": "Listed by the Tamil Nadu Institute of Labour Studies.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "pudhumai-bank-passbook",
+          "name": "Bank passbook",
+          "description": "Listed by the Tamil Nadu Institute of Labour Studies for the direct bank transfer.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "pudhumai-admission-proof",
+          "name": "Admission proof",
+          "description": "Listed by the Tamil Nadu Institute of Labour Studies.",
+          "isOptional": false,
+          "isVerified": true
+        }
+      ],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Check the official scheme page",
+          "description": "Review eligibility and the current application instructions on tnsocialwelfare.tn.gov.in.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Apply through the notified official portal",
+          "description": "The department states that girl students can apply directly through its online portal; confirm the current portal link on the department website.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Bonafide certification",
+          "description": "The Higher Education Department certifies bonafide status every six months (30 June and 31 December).",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: the department webpage refers to 'Penkalvi' while the Institute of Labour Studies refers to 'UMIS'; confirm the current portal name and processing timeline.",
+      "officialUrl": "https://www.tnsocialwelfare.tn.gov.in/en/pudhumai-penn-scheme",
+      "officialDomain": "tn.gov.in",
+      "importantNotes": [
+        "Needs verification: the two official Tamil Nadu pages refer to different portal names ('Penkalvi' and 'UMIS'); confirm the current application route and full document checklist on the official department website.",
+        "Applya never collects Aadhaar numbers, OTPs or bank account details."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://www.tnsocialwelfare.tn.gov.in/en/pudhumai-penn-scheme",
+        "https://tils.tn.gov.in/schemes"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "epfo-uan",
+      "name": "EPFO UAN Member Services",
+      "department": "Employees' Provident Fund Organisation (EPFO)",
+      "jurisdiction": "central",
+      "categoryId": "employment",
+      "shortDescription": "Activate UAN, view EPF passbook, update KYC, file claims/transfers and track pension applications.",
+      "overview": "EPFO's Unified Member Portal provides UAN activation and 'Know Your UAN', passbook access, KYC updates, online claims and account transfers, and tracking for Pension on Higher Wages applications.",
+      "whoCanApply": "EPF members with a Universal Account Number (UAN).",
+      "eligibility": [],
+      "ageCriteria": "Not applicable",
+      "incomeCriteria": "Not applicable",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Activate your UAN",
+          "description": "Activate UAN on the Unified Member Portal, or via the UMANG app using Aadhaar-based Face Authentication.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Use member self-service",
+          "description": "View your passbook, update KYC or submit an online claim or EPF transfer on the official portal.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Track specific applications",
+          "description": "Use EPFO's dedicated tracker for Pension on Higher Wages application status.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: claim settlement rules and timelines are determined by EPFO; check the official portal.",
+      "officialUrl": "https://unifiedportal-mem.epfindia.gov.in/",
+      "officialDomain": "epfindia.gov.in",
+      "importantNotes": [
+        "EPFO has discontinued Direct UAN Allotment through the web portal; UAN generation and activation are available through the UMANG app with Aadhaar-based Face Authentication (EPFO helpdesk 14470).",
+        "Needs verification: exact claim conditions and processing times should be confirmed on epfindia.gov.in.",
+        "Never share your UAN password or OTP with Applya."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://unifiedportal-mem.epfindia.gov.in/",
+        "https://www.epfindia.gov.in/",
+        "https://www.epfindia.gov.in/site_en/FAQ.php"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "eshram",
+      "name": "e-Shram Registration for Unorganised Workers",
+      "department": "Ministry of Labour & Employment, Government of India",
+      "jurisdiction": "central",
+      "categoryId": "employment",
+      "shortDescription": "Free registration in the National Database of Unorganised Workers with a permanent 12-digit UAN.",
+      "overview": "e-Shram is the National Database of Unorganised Workers (NDUW) maintained by the Ministry of Labour & Employment. Registration is free, provides a permanent 12-digit UAN and e-Shram card, and supports access to linked welfare schemes.",
+      "whoCanApply": "Unorganised workers aged 16–59 years who are not members of EPFO, ESIC or a government-funded NPS, including home-based, self-employed, wage, migrant, construction and gig/platform workers.",
+      "eligibility": [],
+      "ageCriteria": "16 to 59 years (e-Shram FAQ and objectives page).",
+      "incomeCriteria": "Not applicable",
+      "documents": [
+        {
+          "id": "eshram-aadhaar",
+          "name": "Aadhaar number",
+          "description": "Required for registration on the official e-Shram portal; never enter it in Applya.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "eshram-mobile",
+          "name": "Aadhaar-linked active mobile number",
+          "description": "Required for self-registration; assisted registration is available at a CSC/State Seva Kendra.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "eshram-bank",
+          "name": "Savings bank account number with IFSC",
+          "description": "Listed as required on the official e-Shram objectives page.",
+          "isOptional": false,
+          "isVerified": true
+        }
+      ],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Choose self-registration or CSC assistance",
+          "description": "Visit https://register.eshram.gov.in/ for self-registration, or a Common Service Centre / State Seva Kendra for assisted biometric registration.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Complete registration on the official portal",
+          "description": "Enter the required details and verify as instructed by e-Shram.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Use your e-Shram UAN",
+          "description": "Your 12-digit UAN is permanent; use it for profile updates and linked schemes.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: card delivery time and scheme-linking rules are maintained on eshram.gov.in.",
+      "officialUrl": "https://eshram.gov.in/",
+      "officialDomain": "eshram.gov.in",
+      "importantNotes": [
+        "Registration on e-Shram is free; no payment to any agent is required.",
+        "Applya never collects or stores Aadhaar numbers, OTPs or bank details — complete registration only on the official portal."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://eshram.gov.in/",
+        "https://register.eshram.gov.in/",
+        "https://www.eshram.gov.in/faqs",
+        "https://eshram.gov.in/e-shram-objectives"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "tn-marriage-assistance",
+      "name": "Tamil Nadu Marriage Assistance Schemes",
+      "department": "Social Welfare and Women Empowerment Department, Government of Tamil Nadu",
+      "jurisdiction": "stateTamilNadu",
+      "categoryId": "women_child",
+      "shortDescription": "Five marriage assistance schemes for daughters of poor parents, orphan girls, widows and inter-caste couples.",
+      "overview": "The department administers five marriage assistance schemes: for daughters of poor parents, orphan girls (Annai Therasa Ninaivu), widows who re-marry (Dharmambal Ammaiyar Ninaivu), widows' daughters (EVR Maniammaiyar Ninaivu) and inter-caste couples (Dr. Muthulakshmi Reddy Ninaivu).",
+      "whoCanApply": "Eligible brides under one of the five schemes. For the Dr. Muthulakshmi Reddy Ninaivu Inter-caste Marriage Assistance Scheme, the official page states the bride should have passed 10th Standard (5th Standard for Scheduled Tribe under Scheme-I), be at least 18 years old at marriage, with no income ceiling.",
+      "eligibility": [],
+      "ageCriteria": "For inter-caste assistance: bride should have completed 18 years of age at the time of marriage with no upper age limit (official department page / Citizens Charter). Other schemes: needs verification.",
+      "incomeCriteria": "Needs verification: income ceilings differ across the five schemes.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Review the five schemes on the official department page",
+          "description": "Compare scheme-specific eligibility, educational qualification and assistance amounts.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Apply through the notified official channel",
+          "description": "Submit through the official department or e-Sevai channel listed for the scheme.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: sanction amounts, document checklists and processing timelines vary by scheme; check the official page and current Citizens Charter.",
+      "officialUrl": "https://tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/marriage-assistance-schemes",
+      "officialDomain": "tn.gov.in",
+      "importantNotes": [
+        "Needs verification: exact assistance amounts, income ceilings, educational qualifications and required documents differ across the five schemes and may be revised; confirm on the official department website."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/marriage-assistance-schemes",
+        "https://tnsocialwelfare.tn.gov.in/sites/default/files/2025-05/SW_CITIZENS_CHARTER_2025_26_ENG.pdf"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "pmjay",
+      "name": "Ayushman Bharat PM-JAY Beneficiary Services",
+      "department": "National Health Authority (NHA)",
+      "jurisdiction": "central",
+      "categoryId": "health",
+      "shortDescription": "Check PM-JAY eligibility, create an Ayushman card, find empanelled hospitals and manage e-KYC.",
+      "overview": "The National Health Authority's beneficiary portal allows users to check whether they are beneficiaries, create an Ayushman card, find empanelled hospitals, link Aadhaar, add family members, redo e-KYC and check card status.",
+      "whoCanApply": "Beneficiaries eligible under Ayushman Bharat PM-JAY as determined on the official NHA portal.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on beneficiary.nha.gov.in.",
+      "incomeCriteria": "Needs verification on beneficiary.nha.gov.in.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Open the official PM-JAY Beneficiary Portal",
+          "description": "Go to https://beneficiary.nha.gov.in/.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Check beneficiary status",
+          "description": "Log in using your mobile number or member ID as instructed on the portal.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Use the listed self-service options",
+          "description": "Use Link Aadhaar, Add Member, Redo e-KYC or Check Status only on the official portal.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: eligibility criteria, coverage details and e-KYC processing rules are maintained by NHA; confirm on the official portal.",
+      "officialUrl": "https://beneficiary.nha.gov.in/",
+      "officialDomain": "nha.gov.in",
+      "importantNotes": [
+        "Needs verification: beneficiary eligibility, coverage limits and document requirements must be confirmed on the official NHA portal.",
+        "Applya does not perform e-KYC, generate Ayushman cards or collect Aadhaar/OTP."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://beneficiary.nha.gov.in/"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "pmkisan",
+      "name": "PM-KISAN Samman Nidhi",
+      "department": "Department of Agriculture and Farmers Welfare, Government of India",
+      "jurisdiction": "central",
+      "categoryId": "agriculture",
+      "shortDescription": "Check beneficiary status (KYS), update missing information and update mobile number on the official portal.",
+      "overview": "The PM-KISAN portal of the Department of Agriculture and Farmers Welfare offers Know Your Status (KYS), beneficiary status, Update Missing Information and Update Mobile Number, along with links to CSC and state seva portals for assisted access.",
+      "whoCanApply": "Landholding farmer families registered under PM-KISAN, subject to official eligibility and exclusion rules.",
+      "eligibility": [],
+      "ageCriteria": "Not specified on the checked official homepage; needs verification.",
+      "incomeCriteria": "Needs verification on pmkisan.gov.in.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Visit the official PM-KISAN portal",
+          "description": "Open https://pmkisan.gov.in/.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Use Know Your Status / information update",
+          "description": "Check beneficiary status or use 'Update Missing Information' and 'Update Mobile Number' as needed.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Seek assisted support if required",
+          "description": "Use the official CSC or state seva portal links provided on pmkisan.gov.in.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: instalment amounts, payment dates and verification procedures are subject to official notifications; check KYS on pmkisan.gov.in.",
+      "officialUrl": "https://pmkisan.gov.in/",
+      "officialDomain": "pmkisan.gov.in",
+      "importantNotes": [
+        "The official portal states that cases such as land ownership acquired after 01-02-2019 or more than one family member receiving benefits have been temporarily withheld pending physical verification; check your status with KYS.",
+        "Needs verification: current eligibility exclusions, instalment amounts and document requirements must be confirmed on the official portal."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://pmkisan.gov.in/"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "pmay-u-2",
+      "name": "PMAY-U 2.0 (Urban Housing)",
+      "department": "Ministry of Housing and Urban Affairs (MoHUA)",
+      "jurisdiction": "central",
+      "categoryId": "housing",
+      "shortDescription": "Apply for or check status under Pradhan Mantri Awas Yojana – Urban 2.0.",
+      "overview": "PMAY-U 2.0 provides financial assistance to eligible urban poor and middle-class families through States/UTs/Primary Lending Institutions to construct, purchase or rent an affordable house over five years starting 1 September 2024.",
+      "whoCanApply": "Eligible urban poor and middle-class families (EWS/LIG/MIG categories) as defined in the official PMAY-U 2.0 guidelines.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification in the official PMAY-U 2.0 guidelines.",
+      "incomeCriteria": "Needs verification: EWS/LIG/MIG income definitions are set by official guidelines.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Access the PMAY-U 2.0 website",
+          "description": "Open the official PMAY-U 2.0 MIS portal linked from https://pmaymis.gov.in/ and click 'Apply for PMAY-U 2.0'.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Register or use an assisted channel",
+          "description": "The official user manual states beneficiaries may apply via the unified web portal, a Common Service Centre (CSC) or the concerned Urban Local Body.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Check application status",
+          "description": "Use the official portal for application status and subsidy processing information.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: eligibility category thresholds, document checklists and subsidy processing timelines are set by the latest official guidelines.",
+      "officialUrl": "https://pmaymis.gov.in/PMAYMIS2_2024/PmayDefault.aspx",
+      "officialDomain": "pmaymis.gov.in",
+      "importantNotes": [
+        "PMAY-U 2.0 applies to urban areas; the official FAQ states families constructing houses in rural areas may apply under PMAY-Grameen.",
+        "Needs verification: confirm current category definitions and documents on the official PMAY-U 2.0 portal before applying."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://pmaymis.gov.in/PMAYMIS2_2024/PMAY-urban-2.html",
+        "https://pmaymis.gov.in/PMAYMIS2_2024/PDF/UserManual/PMAY_UserManual.pdf",
+        "https://pmaymis.gov.in/pmaymis2_2024/PmayFAQ.aspx"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "pmay-g",
+      "name": "PMAY-Gramin (Rural Housing)",
+      "department": "Ministry of Rural Development, Government of India",
+      "jurisdiction": "central",
+      "categoryId": "housing",
+      "shortDescription": "Official portal of the rural housing mission, Pradhan Mantri Awaas Yojana – Gramin.",
+      "overview": "pmayg.nic.in is the official portal of Pradhan Mantri Awaas Yojana – Gramin (PMAY-G) under the Ministry of Rural Development. This catalogue entry confirms the official portal only.",
+      "whoCanApply": "Needs verification on pmayg.nic.in.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on pmayg.nic.in.",
+      "incomeCriteria": "Needs verification on pmayg.nic.in.",
+      "documents": [],
+      "applicationSteps": [],
+      "processingInformation": "Needs verification: eligibility, beneficiary identification, documents and status-check procedures were not verified from an official PMAY-G guideline page in this catalogue build.",
+      "officialUrl": "https://pmayg.nic.in/",
+      "officialDomain": "nic.in",
+      "importantNotes": [
+        "Needs verification: this entry lists the official portal only. Do not treat any unverified details as scheme rules; confirm everything on pmayg.nic.in.",
+        "Applya does not submit rural housing applications."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "needsVerification",
+      "sourceUrls": [
+        "https://pmayg.nic.in/"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "tn-social-security-pensions",
+      "name": "Tamil Nadu Social Security Pension Schemes",
+      "department": "Commissionerate of Revenue Administration and Disaster Management, Government of Tamil Nadu",
+      "jurisdiction": "stateTamilNadu",
+      "categoryId": "pension_welfare",
+      "shortDescription": "Online application for Tamil Nadu social security scheme pensions, verified by the Revenue Department.",
+      "overview": "The Tamil Nadu Revenue Administration Commissionerate provides an online web application for social security scheme pensions. Applications are verified by Revenue Department officials and approved by the Special Tahsildar (Social Security Scheme); the department states petitions are disposed within a prescribed period of 30 days.",
+      "whoCanApply": "Eligible persons under schemes including IGNOAPS (old age), IGNDPS (disability), IGNWPS (widow), Differently Abled Pension Scheme, Destitute Widow Pension Scheme, Chief Minister's Uzhavar Pathukappu Thittam (OAP), Destitute/Deserted Wives Pension Scheme and Pension to Poor Unmarried Women aged 50 years and above.",
+      "eligibility": [],
+      "ageCriteria": "IGNOAPS: 60 years and above; IGNDPS and DAPS: 18 years and above (Tamil Nadu Social Welfare Citizens Charter 2025–26).",
+      "incomeCriteria": "IGNOAPS: household below poverty line (Citizens Charter). Other schemes: needs verification.",
+      "documents": [
+        {
+          "id": "tn-pension-ration-aadhaar",
+          "name": "Copy of Ration Card / Aadhaar Card",
+          "description": "Listed for IGNOAPS in the Tamil Nadu Social Welfare Citizens Charter; requirements vary by scheme.",
+          "isOptional": false,
+          "isVerified": true
+        },
+        {
+          "id": "tn-pension-age-proof",
+          "name": "Proof of age",
+          "description": "Listed for IGNOAPS in the Tamil Nadu Social Welfare Citizens Charter.",
+          "isOptional": false,
+          "isVerified": true
+        }
+      ],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Open the official online pension application",
+          "description": "Go to https://www.cra.tn.gov.in/online_sssp.php.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Submit the application for your scheme",
+          "description": "Provide the required details only on the official portal.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Verification and sanction",
+          "description": "Revenue Department officials verify the application and the Special Tahsildar (Social Security Scheme) sanctions pension to eligible persons.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "The official page states applications are verified and disposed within the prescribed period of 30 days.",
+      "officialUrl": "https://www.cra.tn.gov.in/online_sssp.php",
+      "officialDomain": "tn.gov.in",
+      "importantNotes": [
+        "Needs verification: pension amounts, eligibility and documents differ by scheme; check the official scheme pages and current Citizens Charter before applying.",
+        "Never enter Aadhaar numbers or OTPs into Applya."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://www.cra.tn.gov.in/online_sssp.php",
+        "https://www.cra.tn.gov.in/about_schemes.php",
+        "https://tnsocialwelfare.tn.gov.in/sites/default/files/2025-05/SW_CITIZENS_CHARTER_2025_26_ENG.pdf"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    },
+    {
+      "id": "kmut",
+      "name": "Kalaignar Magalir Urimai Thogai",
+      "department": "Social Welfare and Women Empowerment Department, Government of Tamil Nadu",
+      "jurisdiction": "stateTamilNadu",
+      "categoryId": "financial_aid",
+      "shortDescription": "Monthly ₹1,000 rights grant for eligible women in Tamil Nadu.",
+      "overview": "Kalaignar Magalir Urimai Thogai / Thittam (Women's Rights Grant Scheme) was launched by the Government of Tamil Nadu in September 2023 and provides a monthly grant of ₹1,000 to eligible women. The State Planning Commission documents its scope and impact assessment.",
+      "whoCanApply": "Eligible women heads of families as notified by the Government of Tamil Nadu.",
+      "eligibility": [],
+      "ageCriteria": "Needs verification on kmut.tn.gov.in.",
+      "incomeCriteria": "Needs verification on kmut.tn.gov.in.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Review scheme information and FAQs",
+          "description": "Visit https://kmut.tn.gov.in/ for scheme details, FAQs and e-Sevai centre information.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Check application status on the official portal",
+          "description": "Applicants can check status through the official login at kmut.tn.gov.in.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "Needs verification: eligibility checks, approval and payment schedules are published on kmut.tn.gov.in and through e-Sevai centres.",
+      "officialUrl": "https://kmut.tn.gov.in/",
+      "officialDomain": "tn.gov.in",
+      "importantNotes": [
+        "Needs verification: complete eligibility conditions, required documents and the current application procedure must be confirmed on kmut.tn.gov.in or at a Tamil Nadu e-Sevai centre."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://kmut.tn.gov.in/",
+        "https://spc.tn.gov.in/kalaignar-magalir-urimai-thittam",
+        "https://spc.tn.gov.in/wp-content/uploads/KMUT_Final.pdf"
+      ],
+      "isPopular": true,
+      "isDemonstration": false
+    },
+    {
+      "id": "udyam",
+      "name": "MSME Udyam Registration",
+      "department": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+      "jurisdiction": "central",
+      "categoryId": "business",
+      "shortDescription": "Free, paperless online registration for Micro, Small and Medium Enterprises.",
+      "overview": "The official Ministry of MSME portal states that Udyam Registration is free, fully online, paperless and based on self-declaration, with no document uploads required. It issues a permanent Udyam Registration Number and an e-certificate with a dynamic QR code; no renewal is needed.",
+      "whoCanApply": "Enterprises registering as Micro, Small or Medium Enterprises; the official portal states PAN and GSTIN (as applicable under the CGST Act 2017) are required from 01.04.2021 and Aadhaar validation is used during registration.",
+      "eligibility": [],
+      "ageCriteria": "Not applicable",
+      "incomeCriteria": "Not applicable; classification uses investment in plant and machinery/equipment and turnover.",
+      "documents": [],
+      "applicationSteps": [
+        {
+          "order": 1,
+          "title": "Use only the official Udyam portal",
+          "description": "Open https://udyamregistration.gov.in/ or a Government Single Window System.",
+          "officialOnly": true
+        },
+        {
+          "order": 2,
+          "title": "Complete online self-declaration",
+          "description": "Complete registration with Aadhaar and PAN/GSTIN-linked validation on the official portal; no document upload is required.",
+          "officialOnly": true
+        },
+        {
+          "order": 3,
+          "title": "Download the e-certificate",
+          "description": "After registration, obtain the Udyam Registration e-certificate with dynamic QR code.",
+          "officialOnly": true
+        }
+      ],
+      "processingInformation": "The official portal states registration is free, paperless and based on self-declaration, with a permanent registration number and e-certificate.",
+      "officialUrl": "https://udyamregistration.gov.in/",
+      "officialDomain": "udyamregistration.gov.in",
+      "importantNotes": [
+        "The official portal warns that no private agency or person is authorised to do MSME registration or charge a fee.",
+        "Applya never collects Aadhaar, PAN or GSTIN; complete registration only on the official portal.",
+        "Needs verification: MSME classification thresholds were revised effective 01.04.2025; check the latest notification on udyamregistration.gov.in."
+      ],
+      "lastVerified": "2026-12-23",
+      "verificationStatus": "verified",
+      "sourceUrls": [
+        "https://udyamregistration.gov.in/",
+        "https://udyamregistration.gov.in/msme-registration-process/free-government-portal.html",
+        "https://udyamregistration.gov.in/UdyamRegistration.aspx"
+      ],
+      "isPopular": false,
+      "isDemonstration": false
+    }
+  ]
+}

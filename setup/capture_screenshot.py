@@ -210,7 +210,7 @@ def main():
                                                   "button": "left", "clickCount": 1})
             cdp.call("Input.dispatchMouseEvent", {"type": "mouseReleased", "x": x, "y": y,
                                                   "button": "left", "clickCount": 1})
-            time.sleep(0.8)
+            time.sleep(2.5)
 
         shot = cdp.call("Page.captureScreenshot", {"format": "png"})
         out = os.path.abspath(args.output)

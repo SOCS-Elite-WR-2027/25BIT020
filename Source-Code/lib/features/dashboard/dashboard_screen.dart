@@ -7,7 +7,11 @@ import '../../core/widgets/app_brand.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/disclaimer_banner.dart';
 import '../../core/widgets/section_header.dart';
-import '../../shared/widgets/demo_data_tag.dart';
+import '../../core/widgets/verification_badge.dart';
+import '../../data/models/reference_models.dart';
+import '../../data/repositories/reference_data_repository.dart';
+import '../services/catalogue_controller.dart';
+import '../services/service_details_screen.dart';
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({
@@ -19,19 +23,6 @@ class DashboardScreen extends StatelessWidget {
   final PreferencesStore preferences;
   final ValueChanged<int> onNavigateTab;
 
-  static const _categories = <(String, IconData)>[
-    ('Identity & Certificates', Icons.badge_outlined),
-    ('Education', Icons.school_outlined),
-    ('Employment', Icons.work_outline),
-    ('Women & Child', Icons.family_restroom_outlined),
-    ('Health', Icons.health_and_safety_outlined),
-    ('Agriculture', Icons.agriculture_outlined),
-    ('Housing', Icons.home_outlined),
-    ('Pension & Welfare', Icons.elderly_outlined),
-    ('Financial Aid', Icons.account_balance_wallet_outlined),
-    ('Business', Icons.storefront_outlined),
-  ];
-
   String _greeting() {
     final hour = DateTime.now().hour;
     if (hour < 12) return 'Good morning';
@@ -39,10 +30,24 @@ class DashboardScreen extends StatelessWidget {
     return 'Good evening';
   }
 
+  void _openService(BuildContext context, GovernmentService service) {
+    CatalogueScope.of(context).recordView(service.id);
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => ServiceDetailsScreen(service: service),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final name = preferences.displayName.trim();
+    final repository = ReferenceDataRepository.instance;
+    final catalogue = CatalogueScope.of(context);
+    final recent = catalogue.recentServices(repository);
+    final favourites = catalogue.favouriteServices(repository);
+
     return SafeArea(
       child: CustomScrollView(
         slivers: [
@@ -74,7 +79,6 @@ class DashboardScreen extends StatelessWidget {
                     ],
                   ),
                   const SizedBox(height: AppSizes.lg),
-                  // Search entry (functional: navigates to services directory)
                   Material(
                     color: scheme.brightness == Brightness.dark ? const Color(0xFF1A2230) : Colors.white,
                     borderRadius: BorderRadius.circular(16),
@@ -97,6 +101,21 @@ class DashboardScreen extends StatelessWidget {
                       ),
                     ),
                   ),
+                  const SizedBox(height: AppSizes.sm),
+                  Row(
+                    children: [
+                      Icon(Icons.verified_user_outlined, size: 15, color: scheme.tertiary),
+                      const SizedBox(width: 6),
+                      Expanded(
+                        child: Text(
+                          '${repository.services.length} services · Official sources checked ${repository.lastVerified}',
+                          style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                                color: scheme.onSurfaceVariant,
+                              ),
+                        ),
+                      ),
+                    ],
+                  ),
                 ],
               ),
             ),
@@ -107,9 +126,7 @@ class DashboardScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const DemoDataTag(label: 'Demonstration data — catalogue verification in M2'),
                   const SizedBox(height: AppSizes.md),
-                  // Quick access cards
                   SectionHeader(title: 'Quick access'),
                   const SizedBox(height: AppSizes.sm),
                   GridView.count(
@@ -144,45 +161,46 @@ class DashboardScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: AppSizes.sm),
                   SizedBox(
-                    height: 180,
+                    height: 188,
                     child: ListView.separated(
                       scrollDirection: Axis.horizontal,
-                      itemCount: 3,
+                      itemCount: repository.popularServices.length,
                       separatorBuilder: (_, _) => const SizedBox(width: AppSizes.md),
-                      itemBuilder: (_, i) => SizedBox(
-                        width: 250,
-                        child: AppCard(
-                          onTap: () => onNavigateTab(1),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Row(
-                                children: [
-                                  CircleAvatar(
-                                    backgroundColor: scheme.primaryContainer,
-                                    child: Icon(_popular[i].$2, color: scheme.onPrimaryContainer),
-                                  ),
-                                  const SizedBox(width: 10),
-                                  Expanded(child: Text(_popular[i].$1, maxLines: 2,
-                                      style: Theme.of(context).textTheme.titleMedium)),
-                                ],
-                              ),
-                              const SizedBox(height: 10),
-                              Text(_popular[i].$3, maxLines: 2,
-                                  style: Theme.of(context).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant)),
-                              const Spacer(),
-                              const Text('Sample entry · Not verified',
-                                  style: TextStyle(fontSize: 11, fontStyle: FontStyle.italic)),
-                            ],
+                      itemBuilder: (_, i) {
+                        final service = repository.popularServices[i];
+                        return SizedBox(
+                          width: 260,
+                          child: AppCard(
+                            onTap: () => _openService(context, service),
+                            padding: const EdgeInsets.all(AppSizes.md),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                VerificationBadge(
+                                    status: service.verificationStatus,
+                                    compact: true),
+                                const SizedBox(height: 8),
+                                Text(service.name, maxLines: 2,
+                                    style: Theme.of(context).textTheme.titleMedium),
+                                const SizedBox(height: 4),
+                                Text(service.shortDescription, maxLines: 2,
+                                    style: Theme.of(context).textTheme.bodySmall?.copyWith(color: scheme.onSurfaceVariant)),
+                                const Spacer(),
+                                Text('Official: ${service.officialDomain}',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: Theme.of(context).textTheme.labelSmall?.copyWith(color: scheme.primary)),
+                              ],
+                            ),
                           ),
-                        ),
-                      ),
+                        );
+                      },
                     ),
                   ),
                   const SizedBox(height: AppSizes.xl),
                   SectionHeader(
                     title: 'Browse by category',
-                    subtitle: '10 service categories',
+                    subtitle: '${repository.categories.length} service categories',
                     action: 'Explore',
                     onAction: () => onNavigateTab(1),
                   ),
@@ -196,34 +214,87 @@ class DashboardScreen extends StatelessWidget {
                       crossAxisSpacing: AppSizes.md,
                       childAspectRatio: 2.1,
                     ),
-                    itemCount: _categories.length,
-                    itemBuilder: (_, i) => AppCard(
-                      onTap: () => onNavigateTab(1),
-                      padding: const EdgeInsets.all(AppSizes.md),
-                      child: Row(
-                        children: [
-                          Icon(_categories[i].$2, color: scheme.primary, size: 22),
-                          const SizedBox(width: 10),
-                          Expanded(child: Text(_categories[i].$1,
-                              style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600))),
-                        ],
-                      ),
-                    ),
+                    itemCount: repository.categories.length,
+                    itemBuilder: (_, i) {
+                      final category = repository.categories[i];
+                      final count = repository.categoryCounts[category.id] ?? 0;
+                      return AppCard(
+                        onTap: () => onNavigateTab(1),
+                        padding: const EdgeInsets.all(AppSizes.md),
+                        child: Row(
+                          children: [
+                            Icon(category.icon, color: scheme.primary, size: 22),
+                            const SizedBox(width: 10),
+                            Expanded(child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(category.name,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600)),
+                                Text('$count ${count == 1 ? 'service' : 'services'}',
+                                    style: Theme.of(context).textTheme.labelSmall?.copyWith(color: scheme.onSurfaceVariant)),
+                              ],
+                            )),
+                          ],
+                        ),
+                      );
+                    },
                   ),
                   const SizedBox(height: AppSizes.xl),
                   SectionHeader(title: 'Recently viewed'),
                   const SizedBox(height: AppSizes.sm),
-                  const AppCard(
-                    child: Text('Services you open will appear here for quick access.',
-                        style: TextStyle(fontSize: 13)),
-                  ),
+                  if (recent.isEmpty)
+                    const AppCard(
+                      padding: EdgeInsets.all(AppSizes.md),
+                      child: Text('Services you open will appear here for quick access.',
+                          style: TextStyle(fontSize: 13)),
+                    )
+                  else
+                    AppCard(
+                      padding: const EdgeInsets.all(AppSizes.sm),
+                      child: Column(
+                        children: [
+                          for (final service in recent)
+                            ListTile(
+                              dense: true,
+                              title: Text(service.name,
+                                  style: Theme.of(context).textTheme.bodyMedium),
+                              subtitle: Text(service.officialDomain,
+                                  style: Theme.of(context).textTheme.labelSmall),
+                              trailing: const Icon(Icons.chevron_right_rounded),
+                              onTap: () => _openService(context, service),
+                            ),
+                        ],
+                      ),
+                    ),
                   const SizedBox(height: AppSizes.xl),
                   SectionHeader(title: 'Favourite services', action: 'View', onAction: () => onNavigateTab(3)),
                   const SizedBox(height: AppSizes.sm),
-                  const AppCard(
-                    child: Text('Save services you want to revisit using the favourite button.',
-                        style: TextStyle(fontSize: 13)),
-                  ),
+                  if (favourites.isEmpty)
+                    const AppCard(
+                      padding: EdgeInsets.all(AppSizes.md),
+                      child: Text('Save services you want to revisit using the favourite button.',
+                          style: TextStyle(fontSize: 13)),
+                    )
+                  else
+                    AppCard(
+                      padding: const EdgeInsets.all(AppSizes.sm),
+                      child: Column(
+                        children: [
+                          for (final service in favourites.take(3))
+                            ListTile(
+                              dense: true,
+                              title: Text(service.name,
+                                  style: Theme.of(context).textTheme.bodyMedium),
+                              subtitle: Text(service.officialDomain,
+                                  style: Theme.of(context).textTheme.labelSmall),
+                              trailing: const Icon(Icons.chevron_right_rounded),
+                              onTap: () => _openService(context, service),
+                            ),
+                        ],
+                      ),
+                    ),
                   const SizedBox(height: AppSizes.xl),
                   const DisclaimerBanner(),
                   const SizedBox(height: AppSizes.xl),
@@ -235,12 +306,6 @@ class DashboardScreen extends StatelessWidget {
       ),
     );
   }
-
-  static const _popular = <(String, IconData, String)>[
-    ('Aadhaar Services', Icons.fingerprint_outlined, 'Identity proof updates (Demo placeholder)'),
-    ('Birth Certificate', Icons.baby_changing_station_outlined, 'Civil registration guidance (Demo placeholder)'),
-    ('TN Housing Scheme', Icons.home_outlined, 'Housing assistance guidance (Demo placeholder)'),
-  ];
 }
 
 class _QuickCard extends StatelessWidget {

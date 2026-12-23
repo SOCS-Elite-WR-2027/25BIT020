@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-23",
+  "categories": [
+    {
+      "id": "identity",
+      "name": "Identity & Certificates",
+      "iconName": "badge",
+      "description": "Aadhaar services, DigiLocker, passports, driving licences and civil certificates.",
+      "sortOrder": 1
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "iconName": "school",
+      "description": "National scholarships and Tamil Nadu higher-education assistance.",
+      "sortOrder": 2
+    },
+    {
+      "id": "employment",
+      "name": "Employment",
+      "iconName": "work",
+      "description": "EPFO member services and e-Shram registration for unorganised workers.",
+      "sortOrder": 3
+    },
+    {
+      "id": "women_child",
+      "name": "Women & Child",
+      "iconName": "family_restroom",
+      "description": "Tamil Nadu Social Welfare marriage assistance and women's welfare schemes.",
+      "sortOrder": 4
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "iconName": "health_and_safety",
+      "description": "Ayushman Bharat PM-JAY beneficiary and Ayushman card services.",
+      "sortOrder": 5
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture",
+      "iconName": "agriculture",
+      "description": "PM-KISAN income support and farmer services.",
+      "sortOrder": 6
+    },
+    {
+      "id": "housing",
+      "name": "Housing",
+      "iconName": "home",
+      "description": "Pradhan Mantri Awas Yojana urban and rural housing information.",
+      "sortOrder": 7
+    },
+    {
+      "id": "pension_welfare",
+      "name": "Pension & Welfare",
+      "iconName": "elderly",
+      "description": "Tamil Nadu social security pension applications and scheme information.",
+      "sortOrder": 8
+    },
+    {
+      "id": "financial_aid",
+      "name": "Financial Aid",
+      "iconName": "account_balance_wallet",
+      "description": "Direct benefit transfers and monthly rights grants.",
+      "sortOrder": 9
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "iconName": "storefront",
+      "description": "MSME Udyam registration for micro, small and medium enterprises.",
+      "sortOrder": 10
+    }
+  ]
+}
