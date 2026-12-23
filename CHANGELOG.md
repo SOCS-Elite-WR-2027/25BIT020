@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [55259e3] - 2026-12-23 22:35:44 IST
+
+- **Progression**: `399b613` --> `55259e3`
+- **Old Commit Hash**: `399b613`
+- **New Commit Hash**: `55259e3`
+- **Timestamp (IST)**: `2026-12-23 22:35:44 IST`
+- **Commit Message**: `commit`
+
+### Progression Summary
+Implemented Milestone M2: bundled read-only catalogue of 10 categories and 17 government services sourced only from official gov.in, nic.in and tn.gov.in pages checked on 2026-12-23; 16 entries marked `verified` and 1 (`PMAY-Gramin`) marked `needsVerification`, with unconfirmed details explicitly labelled "Needs verification" and no fabricated fees, deadlines or document checklists.
+Added immutable reference models, an offline `ReferenceDataRepository`, device-local favourites and recently viewed state, a searchable/filterable/sortable Services directory, a Service Details screen with official steps, documents, sources and `url_launcher` portal opening, plus disclaimer and "never submits for you" notices.
+Replaced M1 demo placeholders on the dashboard, wired the Favourites tab, and extended widget tests to 5 passing tests.
+Captured a genuine light-theme Services screenshot with Chrome CDP (`assets/screenshots/02-services.png`, 101,194 bytes) and increased the post-click settle delay in `setup/capture_screenshot.py`.
+Verified with `flutter analyze` (no issues), `flutter test` (5/5 passed) and `flutter build web --release --no-wasm-dry-run` (succeeded).
+
+---
 ## [8cbac20] - 2026-12-23 22:01:59 IST
 
 - **Progression**: `cb1e0ba` --> `89111a4` --> `8cbac20`
