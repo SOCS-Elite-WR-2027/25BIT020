@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [8cbac20] - 2026-12-23 22:01:59 IST
+
+- **Progression**: `cb1e0ba` --> `89111a4` --> `8cbac20`
+- **Old Commit Hash**: `cb1e0ba`
+- **New Commit Hash**: `8cbac20`
+- **Timestamp (IST)**: `2026-12-23 22:01:59 IST`
+- **Commit Message**: `feat(m1): build Applya UI foundation, themes, onboarding and dashboard`
+
+### Progression Summary
+Built Milestone M1: Applya branding, animated splash, 3-slide onboarding, Material 3 light/dark themes, responsive 5-tab navigation shell, and the dashboard with demo-labelled placeholders.
+Added About Applya, Privacy Policy, reusable design-system widgets, Tamil ARB localization preparation, and corrected the Android package ID to `com.applya.app`.
+Captured a genuine light-theme dashboard screenshot with Chrome CDP (`assets/screenshots/01-dashboard.png`) and added the capture helper in `setup/capture_screenshot.py`.
+Verified with `flutter analyze` (no issues), `flutter test` (3/3 passed), and `flutter build web --release` (succeeded).
+
+### Keylogger Report
+No keylogger was used and no keystrokes were collected or reviewed for this checkpoint, in compliance with project privacy rules.
+Work consisted of implementing M1 screens, theme/routing infrastructure, widget tests, and genuine browser screenshot capture.
+All staged source files correspond to M1 changes; an unrelated screenshot file in `assets/screenshots/` was left unstaged and untouched.
+No keylogger log files were read or generated as part of this workflow.
+
+---
 ## [cb1e0ba] - 2026-12-23 21:28:49 IST
 
 - **Progression**: `da0a8cf` --> `b5010bc` --> `cb1e0ba`
