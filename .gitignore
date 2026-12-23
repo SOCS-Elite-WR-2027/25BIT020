@@ -25,3 +25,7 @@ Source-Code/android/app/profile/
 Source-Code/android/app/release/
 Source-Code/ios/Flutter/ephemeral/
 Source-Code/macos/Flutter/ephemeral/
+
+# Python
+__pycache__/
+*.pyc

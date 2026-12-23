@@ -1,4 +1,4 @@
-package com.applya.applya
+package com.applya.app
 
 import io.flutter.embedding.android.FlutterActivity
 
