@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cb1e0ba] - 2026-12-23 21:28:49 IST
+
+- **Progression**: `da0a8cf` --> `b5010bc` --> `cb1e0ba`
+- **Old Commit Hash**: `da0a8cf`
+- **New Commit Hash**: `cb1e0ba`
+- **Timestamp (IST)**: `2026-12-23 21:28:49 IST`
+- **Commit Message**: `chore: scaffold Flutter project structure for Applya`
+
+### Progression Summary
+Initialized a new Flutter project in `Source-Code/` (`applya`, `com.applya.app`, Android/Web) and added the approved clean-architecture folder skeleton.
+Created root `assets/`, `setup/`, and `apk/` placeholders, including `apk/README.md` and `.gitkeep` files for tracked empty directories.
+Updated root `.gitignore` to exclude Flutter/Dart build artifacts and local Android properties while keeping source files staged.
+Verified the scaffold with `flutter analyze` (no issues) and `flutter test` (default smoke test passed) before committing.
+
+### Keylogger Report
+No keylogger was used and no keystrokes were collected or reviewed for this checkpoint, in compliance with project privacy rules.
+The work consisted of scaffolding the Flutter project structure and running verification commands (`flutter analyze`, `flutter test`).
+Staged files match the actual scaffold changes; local/generated files (`android/local.properties`, `.dart_tool/`, `.idea/`, ignored wrapper binaries) were not committed.
+No keylogger log files were read or generated as part of this workflow.
+
+---
 ## [da0a8cf] - 2026-12-23 20:46:32 IST
 
 - **Progression**: `8499e45` --> `aa259a5` --> `da0a8cf`
