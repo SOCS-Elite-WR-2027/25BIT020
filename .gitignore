@@ -11,3 +11,17 @@ dist-ssr/
 .DS_Store
 Thumbs.db
 *.log
+
+# Flutter/Dart (Source-Code)
+Source-Code/.dart_tool/
+Source-Code/.idea/
+Source-Code/build/
+Source-Code/.flutter-plugins-dependencies
+Source-Code/.pub-cache/
+Source-Code/android/local.properties
+Source-Code/android/.gradle/
+Source-Code/android/app/debug/
+Source-Code/android/app/profile/
+Source-Code/android/app/release/
+Source-Code/ios/Flutter/ephemeral/
+Source-Code/macos/Flutter/ephemeral/
